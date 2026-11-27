@@ -138,6 +138,7 @@ export function App() {
 - [API](#api)
 - [Notes and limitations](#notes-and-limitations)
 - [Requirements](#requirements)
+- [Related packages](#related-packages)
 - [License](#license)
 
 ## Usage
@@ -514,6 +515,20 @@ interface InitialConsent {
 - A web browser to show the bar. Server-side rendering is supported.
 - Node.js 20 or newer for server-side rendering and build tools.
 - Works with `import` and `require`. TypeScript types included.
+
+## Related packages
+
+consentbar comes in three packages. Install only the one that matches your project: react-consent-bar already includes consentbar, and next-consent-bar includes both.
+
+| Package | Use it for |
+|---|---|
+| [consentbar](https://www.npmjs.com/package/consentbar) | Any website: plain HTML, WordPress, PHP, Vue, Svelte and more. The banner itself, plus `consentbar/server` to read consent on any server. |
+| **[react-consent-bar](https://www.npmjs.com/package/react-consent-bar)** (this package) | React apps (Vite, Create React App, Remix): hooks and components such as `useConsent()`, `<ConsentGate>` and `<PrivacyChoicesButton>`. |
+| [next-consent-bar](https://www.npmjs.com/package/next-consent-bar) | Next.js: everything in react-consent-bar, plus `<ConsentScript>` and reading consent on the server, so there is no banner flash. |
+
+Also useful: [crumbjar](https://www.npmjs.com/package/crumbjar), typed cookies that can wait for consent before they are saved.
+
+**[Live demo](https://ckgiri.github.io/consentbar/)** · [About consentbar](https://ckgiri.github.io/consentbar/about.html)
 
 ## License
 
